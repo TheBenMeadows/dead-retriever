@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/dead-retriever/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/dead-retriever)
+
 # dead-retriever
 
 Code for the paper on diagnosing a silently inert retriever in hybrid search from the fused scores alone.
